@@ -1,7 +1,9 @@
 # TOEIC 800+ 単語カード
 
-TOEIC 800〜990点レベルの単語339語を、スワイプで覚えるスマホ向けWebアプリです。
-サーバー不要の静的サイトなので、GitHub Pagesでそのまま公開できます。
+TOEIC 800〜990点レベルの単語339語を、スワイプで覚えるスマホ向けWebアプリ
+サーバー不要の静的サイト
+主にCluade opus 5.5を用いて作成、基本的には作成者の学習のためにのみ使用。
+収録されている単語はcluadeにテキトーに集めさせたものであり、何か特定の参考書その他図書の内容は参考にしていない
 
 ## 操作
 
@@ -27,21 +29,6 @@ pdf.js       PDF出力（html2canvas + jsPDF）
 app.js       スワイプ・出題・画面切り替え
 ```
 
-## GitHub Pagesで公開する
-
-```bash
-git init
-git add .
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/MasqueradeBall/toeic-cards.git
-git push -u origin main
-```
-
-GitHubのリポジトリで Settings → Pages を開き、Source を「Deploy from a branch」、Branch を `main` / `(root)` にして保存します。
-数分後に `https://MasqueradeBall.github.io/toeic-cards/` で開けます。
-スマホのSafariやChromeで開き、共有メニューから「ホーム画面に追加」するとアプリのように使えます。
-
 ## 単語を追加する
 
 `words.js` の配列に1行ずつ足します。
@@ -54,8 +41,7 @@ GitHubのリポジトリで Settings → Pages を開き、Source を「Deploy f
 
 ## 学習記録について
 
-記録はブラウザの localStorage に保存されるため、端末やブラウザごとに別々です。
-ブラウザのデータを消すと記録も消えるので、記録タブの「記録を書き出す」でときどきバックアップを取ってください。
+記録はブラウザの localStorage に保存される
 
 ## 使用ライブラリ
 
@@ -63,4 +49,4 @@ GitHubのリポジトリで Settings → Pages を開き、Source を「Deploy f
 - [jsPDF](https://github.com/parallax/jsPDF) 2.5.1（MIT）
 - Google Fonts: Zen Kaku Gothic New / Source Serif 4（SIL OFL）
 
-単語の選定と例文はこのリポジトリのために独自に作成したものです。
+単語の選定と例文はこのリポジトリのためにclaudeが独自に作成
